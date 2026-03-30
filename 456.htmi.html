@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天晴文創 | 從創作中發掘美好</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Noto+Sans+TC:wght@300;400;700&family=Noto+Serif+TC:wght@500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ffe010',
+                        secondary1: '#d4a373',
+                        secondary2: '#ffdcd7',
+                        clay: '#f8f5f2', // 雜誌紙張底色
+                        ink: '#2d2d2d'   // 深灰墨色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans TC', 'sans-serif'],
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        serif: ['Noto Serif TC', 'serif'],
+                    },
+                    borderRadius: {
+                        'soft': '2rem',
+                        'full': '9999px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8f5f2; color: #2d2d2d; overflow-x: hidden; }
+        
+        /* 日系雜誌排版常用的文字直排微調 */
+        .vertical-text {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+
+        /* 自定義動畫：微風浮動 */
+        @keyframes float {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(10px, -15px) rotate(2deg); }
+            100% { transform: translate(0, 0) rotate(0deg); }
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+
+        /* 按鈕縮放效果 */
+        .btn-hover { transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1); }
+        .btn-hover:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(212, 163, 115, 0.2); }
+    </style>
+</head>
+<body class="font-sans">
+
+    <nav class="fixed w-full z-50 px-8 py-6 flex justify-between items-center mix-blend-difference text-white">
+        <div class="font-montserrat font-bold text-2xl tracking-tighter">SUNNY SIDE.</div>
+        <div class="hidden md:flex space-x-8 text-sm tracking-widest uppercase">
+            <a href="#" class="hover:opacity-60 transition">Story</a>
+            <a href="#" class="hover:opacity-60 transition">Collection</a>
+            <a href="#" class="hover:opacity-60 transition">Contact</a>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute top-20 right-[10%] w-64 h-64 bg-secondary2 rounded-full blur-3xl opacity-50 animate-float"></div>
+        <div class="absolute bottom-20 left-[5%] w-96 h-96 bg-primary rounded-full blur-[100px] opacity-30 animate-float" style="animation-delay: 2s;"></div>
+
+        <div class="container mx-auto px-6 grid md:grid-cols-12 gap-8 items-center relative z-10">
+            <div class="md:col-span-5 mb-12 md:mb-0">
+                <span class="font-montserrat text-secondary1 tracking-[0.3em] uppercase text-sm mb-4 block">Crafting Tomorrow</span>
+                <h1 class="text-6xl md:text-8xl font-serif leading-tight mb-6">從創作中<br><span class="text-secondary1">發掘</span>美好</h1>
+                <p class="text-lg text-gray-500 mb-10 max-w-sm leading-relaxed">
+                    生活不只是日子，是每個物件留下的痕跡。來這裡，帶點什麼離開，溫暖你的日常。
+                </p>
+                <a href="#explore" class="btn-hover inline-block bg-primary text-ink px-10 py-4 rounded-full font-bold tracking-widest text-sm uppercase">
+                    開啟探索
+                </a>
+            </div>
+            
+            <div class="md:col-span-7 relative">
+                <div class="aspect-[4/5] overflow-hidden rounded-soft shadow-2xl relative">
+                    <img src="https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?auto=format&fit=crop&q=80&w=1200" alt="文創概念圖" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-10 -left-10 bg-white p-8 rounded-soft shadow-xl hidden md:block w-64">
+                    <p class="text-xs leading-loose text-gray-400">
+                        EST. 2024 / TAIPEI <br>
+                        "A piece of sunshine in your pocket."
+                    </p>
+                </div>
+                <svg class="absolute -top-10 -right-10 w-32 h-32 text-primary animate-spin-slow" style="animation: spin 10s linear infinite;" viewBox="0 0 100 100">
+                    <path id="circlePath" fill="none" d="M 10, 50 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" />
+                    <text class="text-[8px] uppercase tracking-[0.2em] fill-current">
+                        <textPath href="#circlePath">Sunny Side Design Studio • Brand Identity • </textPath>
+                    </text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-serif mb-12">品牌使命</h2>
+                <div class="h-px w-20 bg-secondary1 mx-auto mb-12"></div>
+                <p class="text-2xl md:text-3xl leading-relaxed font-light text-gray-600 italic">
+                    「我們相信，好的設計不應只是裝飾，而是能在靜謐的午後，為你遞上一份如同天晴般的溫潤心情。」
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="explore" class="py-24 bg-clay">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-serif mb-4">精選選物</h2>
+                    <p class="text-gray-400 tracking-widest uppercase text-xs">Curated Collection</p>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#" class="text-sm border-b border-ink pb-1 hover:text-secondary1 transition">查看全部系列</a>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden rounded-soft mb-6 bg-secondary2">
+                        <img src="https://images.unsplash.com/photo-1586024486164-89a462796a54?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="陶瓷製品">
+                    </div>
+                    <h3 class="text-lg font-serif mb-2">手作溫潤陶杯</h3>
+                    <p class="text-gray-400 text-sm">每一口茶，都能感受泥土與火的呼吸。</p>
+                </div>
+
+                <div class="group cursor-pointer md:mt-12">
+                    <div class="aspect-[3/4] overflow-hidden rounded-soft mb-6 bg-primary">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="筆記本">
+                    </div>
+                    <h3 class="text-lg font-serif mb-2">亞麻紋理記事本</h3>
+                    <p class="text-gray-400 text-sm">留給靈感最純粹的收容所。</p>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden rounded-soft mb-6 bg-secondary1">
+                        <img src="https://images.unsplash.com/photo-1616489953149-864c2445e7fe?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="香氛">
+                    </div>
+                    <h3 class="text-lg font-serif mb-2">晨曦木質香氛</h3>
+                    <p class="text-gray-400 text-sm">將清晨的第一縷陽光封存在氣息裡。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-secondary2/30">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1522204538344-922f76eba0a4?auto=format&fit=crop&q=80&w=1000" class="rounded-soft shadow-lg rotate-2" alt="工作坊">
+            </div>
+            <div class="w-full md:w-1/2">
+                <div class="mb-8">
+                    <div class="flex gap-1 mb-4">
+                        <span class="text-primary text-xl">★★★★★</span>
+                    </div>
+                    <p class="text-xl leading-relaxed text-gray-700 mb-6 font-light">
+                        「自從在天晴選購了辦公桌上的擺飾，每天早晨進入工作狀態前，心情都變得格外平靜。這不僅是商品，更是生活態度的延伸。」
+                    </p>
+                    <cite class="not-italic font-montserrat font-bold text-sm tracking-widest">— 林語欣, 獨立設計師</cite>
+                </div>
+                <div class="grid grid-cols-3 gap-4 border-t border-gray-200 pt-8">
+                    <div class="text-center">
+                        <div class="text-2xl font-serif">5k+</div>
+                        <div class="text-[10px] text-gray-400 uppercase">開心使用者</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-serif">200+</div>
+                        <div class="text-[10px] text-gray-400 uppercase">原創選物</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-serif">15</div>
+                        <div class="text-[10px] text-gray-400 uppercase">在地合作藝術家</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-ink text-white pt-24 pb-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-1 md:col-span-2">
+                    <h2 class="font-montserrat text-3xl font-bold mb-6">SUNNY SIDE.</h2>
+                    <p class="text-gray-400 max-w-sm leading-loose text-sm">
+                        我們是一家專注於挖掘生活美學的文創平台，透過溫暖的選物與故事，連結創作與日常。歡迎來到天晴，讓我們一起發現美好。
+                    </p>
+                    <div class="flex gap-6 mt-8">
+                        <a href="#" class="text-white hover:text-primary transition">Instagram</a>
+                        <a href="#" class="text-white hover:text-primary transition">Facebook</a>
+                        <a href="#" class="text-white hover:text-primary transition">Pinterest</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-sm tracking-widest uppercase">工作室地址</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        台北市大安區青田街 100 號<br>
+                        (02) 2345-6789<br>
+                        hello@sunnyside.com
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-sm tracking-widest uppercase">營業時間</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        週二 — 週五 / 11:00 - 19:00<br>
+                        週末 / 10:00 - 20:00<br>
+                        週一固定公休
+                    </p>
+                </div>
+            </div>
+            
+            <div class="w-full h-64 rounded-soft overflow-hidden grayscale opacity-50 contrast-125 mb-12 bg-gray-800 flex items-center justify-center">
+                <span class="text-xs tracking-[0.5em] text-gray-500 uppercase">Map View / Google Maps Integration Area</span>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">© 2024 天晴文創 SUNNY SIDE INC. All Rights Reserved.</p>
+                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-ink transition">
+                    ↑
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <svg class="fixed inset-0 pointer-events-none opacity-20 z-0" xmlns="http://www.w3.org/2000/svg">
+        <circle class="animate-float" cx="10%" cy="20%" r="2" fill="#d4a373" />
+        <circle class="animate-float" cx="85%" cy="40%" r="3" fill="#ffe010" style="animation-delay: 1s;" />
+        <circle class="animate-float" cx="40%" cy="80%" r="2" fill="#ffdcd7" style="animation-delay: 3s;" />
+    </svg>
+
+</body>
+</html>
